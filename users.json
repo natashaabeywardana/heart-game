@@ -1,0 +1,31 @@
+[
+    {
+        "username": "Jona",
+        "password": "$2y$10$IONXA3xiWYwM3XzOjNuJIedB9CCpKPBkxXl7uRjUkym3qyLb0GJzW",
+        "email": "natashaabeywardana810@gmail.com",
+        "created_at": "2025-11-25 11:20:20",
+        "high_score": 0,
+        "games_played": 0
+    },
+    {
+        "username": "Natasha",
+        "password": "$2y$10$S6UwyfVMcGlnWT.TxFvB0eHdtIP.evadWoOvJ9\/k0nSBxoKCwc4xG",
+        "email": "natashaabeywardana810@gmail.com",
+        "created_at": "2025-11-25 11:22:53",
+        "high_score": 0,
+        "games_played": 0
+    },
+    {
+        "username": "teena",
+        "password": "$2y$10$XUIAE6b433\/6EzXedwpcJ.v6.\/8bkT6PDpJHsf9ODmM3Bf0c2h1uO",
+        "email": "",
+        "created_at": "2025-11-25 11:31:46",
+        "high_score": 0,
+        "games_played": 0
+    },
+    {
+        "username": "1001358",
+        "password": "$2y$10$jZTce7EYztuR2p1aeINzSOFP0Rd4BspRtZ\/p03AEdLekLMSQtMA7G",
+        "created_at": "2025-11-25 16:36:07"
+    }
+]
